@@ -893,5 +893,24 @@
       "X12 exchange configuration (mailbox, EFT matching) gated behind production controls; Dapr/Kafka release guide"
     ],
     "problem": "Denied insurance claims quietly drain specialty practices; MedOps Global structures denial recovery — suggestion, appeal, filing and reconciliation — so recoveries are pursued before deadlines lapse and measured against real dollars recovered."
+  },
+  "integrationhub": {
+    "repos": [
+      "integrationhub"
+    ],
+    "title": "IntegrationHub — Financial Infrastructure Digital Twin",
+    "arch": "Python · standard-library-only local simulation build (SQLite storage, single-process HTTP server, browser console)",
+    "overview": "A local financial-infrastructure digital twin covering 11 African markets (São Tomé e Príncipe, Angola, Tanzania, Nigeria, Kenya, Mozambique, Ghana, Cabo Verde, Sierra Leone, Liberia and Senegal) with a separate financial workspace alongside the original provider console. It models virtual banks and customer accounts with synthetic deposits, reserves and holds; a per-market interbank switch with idempotent payment references; a central reserve book for immediate gross transfers and atomic multilateral net settlement windows; a fault catalogue (refusals, timeouts, lost acknowledgements, duplicate delivery, statement gaps, amount mismatches); internal reconciliation with exception repair; virtual-clock recovery; and simulated expiring/revocable open-banking grants. 95 configurable country scenarios plus 8 fixtures give 103 request profiles. State is a local snapshot with an append-only posting history; no real money, external APIs or credentials are involved.",
+    "features": [
+      "Financial twin workspace for 11 markets with shared market registry and localised provider console",
+      "Virtual banks and accounts with double-entry journal, derived balances and net clearing positions",
+      "Per-market interbank switch with deduplication of stable payment references",
+      "Gross and scheduled multilateral net settlement against a central reserve book",
+      "Fault injection: refusal, unavailability, timeout, lost reply, unresolved result, duplicate delivery, missing statement, amount mismatch",
+      "Reconciliation with exception repair history and independent read-only statement comparison",
+      "Simulated open banking with expiring, revocable single-account balance/history grants",
+      "Browser check suites (check_hub.py, check_ui.py, check_finance.py) across all 11 markets and three viewport widths"
+    ],
+    "problem": "Payment and banking integration work is usually rehearsed against live provider sandboxes or ad-hoc mocks — IntegrationHub gives NewWave a self-contained, offline digital twin where transfers, settlement, reconciliation, recovery and open-banking grants can be rehearsed end-to-end per market before touching any real integration."
   }
 }
